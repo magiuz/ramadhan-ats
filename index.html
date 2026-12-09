@@ -430,7 +430,7 @@
               <span class="tab-badge px-1.5 py-0.5 rounded-full text-[10px] font-extrabold" id="badge-individu">0</span>
             </button>
             <button type="button" data-tab="keluarga" class="sheet-tab flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition-all">
-              <span>Orang Tua</span>
+              <span>keluarga</span>
               <span class="tab-badge px-1.5 py-0.5 rounded-full text-[10px] font-extrabold" id="badge-keluarga">0</span>
             </button>
             <button type="button" data-tab="sekolah" class="sheet-tab flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition-all">
@@ -562,7 +562,7 @@
         </button>
         <button type="button" data-tab="keluarga" class="bottom-nav-btn flex flex-col items-center justify-center py-1 rounded-xl transition-colors">
           <svg class="w-5 h-5 mb-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-          <span class="text-[10px] font-bold">Ortu</span>
+          <span class="text-[10px] font-bold">keluarga</span>
         </button>
         <button type="button" data-tab="sekolah" class="bottom-nav-btn flex flex-col items-center justify-center py-1 rounded-xl transition-colors">
           <svg class="w-5 h-5 mb-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
@@ -607,7 +607,7 @@
             <label for="prog-sheet" class="block text-xs font-bold text-slate-700 mb-1">Bidang / Sheet <span class="text-rose-500">*</span></label>
             <select id="prog-sheet" required class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-semibold focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600/30 focus:border-emerald-600 disabled:bg-slate-100 disabled:text-slate-600 disabled:cursor-not-allowed">
               <option value="individu">Individu</option>
-              <option value="keluarga">Orang Tua</option>
+              <option value="keluarga">keluarga</option>
               <option value="sekolah">Sekolah</option>
               <option value="masyarakat">Masyarakat</option>
             </select>
@@ -714,7 +714,7 @@
               <label for="edit-pj-bidang" class="block text-[11px] font-bold text-slate-700 mb-1">Bidang Tugas (Hak Edit) <span class="text-rose-500">*</span></label>
               <select id="edit-pj-bidang" required class="w-full px-3 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-emerald-600/30 focus:border-emerald-600">
                 <option value="individu">Bidang Individu</option>
-                <option value="keluarga">Bidang Orang Tua</option>
+                <option value="keluarga">Bidang keluarga</option>
                 <option value="sekolah">Bidang Sekolah</option>
                 <option value="masyarakat">Bidang Masyarakat</option>
                 <option value="all">Semua Bidang (4 Bidang)</option>
@@ -874,14 +874,14 @@
 
     const DEFAULT_PJS = [
       { id: 'pj_1', nama: 'Budi Kurniawan', bidang: 'individu', jabatan: 'PJ Program Individu', aktif: true },
-      { id: 'pj_2', nama: 'Siti Aminah', bidang: 'keluarga', jabatan: 'PJ Program Orang Tua', aktif: true },
+      { id: 'pj_2', nama: 'Siti Aminah', bidang: 'keluarga', jabatan: 'PJ Program keluarga', aktif: true },
       { id: 'pj_3', nama: 'Ahmad Fauzi', bidang: 'sekolah', jabatan: 'PJ Program Sekolah', aktif: true },
       { id: 'pj_4', nama: 'Dewi Kartika', bidang: 'masyarakat', jabatan: 'PJ Program Masyarakat', aktif: true },
     ];
 
     const SHEETS = {
       individu:   { key: 'individu',   label: 'Individu',    desc: 'Program pembinaan ibadah harian, tilawah, dan karakter personal siswa.' },
-      keluarga:   { key: 'keluarga',   label: 'Orang Tua',   desc: 'Program sinergi keluarga, kajian parenting Ramadhan, dan peran wali murid.' },
+      keluarga:   { key: 'keluarga',   label: 'keluarga',   desc: 'Program sinergi keluarga, kajian parenting Ramadhan, dan peran wali murid.' },
       sekolah:    { key: 'sekolah',    label: 'Sekolah',     desc: 'Program kegiatan kolektif dan kultur Islami di lingkungan sekolah.' },
       masyarakat: { key: 'masyarakat', label: 'Masyarakat',  desc: 'Program syiar, bakti sosial, dan kepedulian terhadap masyarakat sekitar.' },
       rekap:      { key: 'rekap',      label: 'Rekap Semua', desc: 'Ringkasan gabungan seluruh usulan program dari 4 bidang sekaligus.' },
@@ -889,7 +889,7 @@
 
     const BIDANG_LABELS = {
       individu: 'Bidang Individu',
-      keluarga: 'Bidang Orang Tua',
+      keluarga: 'Bidang keluarga',
       sekolah: 'Bidang Sekolah',
       masyarakat: 'Bidang Masyarakat',
       all: 'Semua Bidang',
